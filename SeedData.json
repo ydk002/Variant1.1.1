@@ -1,0 +1,282 @@
+{
+  "authors": [
+    {
+      "authorId": 1,
+      "name": "George Orwell"
+    },
+    {
+      "authorId": 2,
+      "name": "J.K. Rowling"
+    },
+    {
+      "authorId": 3,
+      "name": "Stephen King"
+    },
+    {
+      "authorId": 4,
+      "name": "Agatha Christie"
+    },
+    {
+      "authorId": 5,
+      "name": "Isaac Asimov"
+    }
+  ],
+  "books": [
+    {
+      "bookId": 1,
+      "title": "1984",
+      "category": "Fiction",
+      "price": 15.99,
+      "stock": 25,
+      "authorId": 1
+    },
+    {
+      "bookId": 2,
+      "title": "Animal Farm",
+      "category": "Fiction",
+      "price": 12.99,
+      "stock": 30,
+      "authorId": 1
+    },
+    {
+      "bookId": 3,
+      "title": "Harry Potter and the Philosopher's Stone",
+      "category": "Fantasy",
+      "price": 22.99,
+      "stock": 15,
+      "authorId": 2
+    },
+    {
+      "bookId": 4,
+      "title": "Harry Potter and the Chamber of Secrets",
+      "category": "Fantasy",
+      "price": 22.99,
+      "stock": 12,
+      "authorId": 2
+    },
+    {
+      "bookId": 5,
+      "title": "The Shining",
+      "category": "Horror",
+      "price": 18.99,
+      "stock": 8,
+      "authorId": 3
+    },
+    {
+      "bookId": 6,
+      "title": "It",
+      "category": "Horror",
+      "price": 24.99,
+      "stock": 3,
+      "authorId": 3
+    },
+    {
+      "bookId": 7,
+      "title": "Murder on the Orient Express",
+      "category": "Mystery",
+      "price": 14.99,
+      "stock": 20,
+      "authorId": 4
+    },
+    {
+      "bookId": 8,
+      "title": "And Then There Were None",
+      "category": "Mystery",
+      "price": 13.99,
+      "stock": 18,
+      "authorId": 4
+    },
+    {
+      "bookId": 9,
+      "title": "Foundation",
+      "category": "Science Fiction",
+      "price": 19.99,
+      "stock": 10,
+      "authorId": 5
+    },
+    {
+      "bookId": 10,
+      "title": "I, Robot",
+      "category": "Science Fiction",
+      "price": 16.99,
+      "stock": 14,
+      "authorId": 5
+    }
+  ],
+  "customers": [
+    {
+      "customerId": 1,
+      "name": "Alice Johnson"
+    },
+    {
+      "customerId": 2,
+      "name": "Bob Smith"
+    },
+    {
+      "customerId": 3,
+      "name": "Carol Williams"
+    },
+    {
+      "customerId": 4,
+      "name": "David Brown"
+    },
+    {
+      "customerId": 5,
+      "name": "Emma Davis"
+    }
+  ],
+  "orders": [
+    {
+      "orderId": 1,
+      "date": "2024-11-01T10:30:00",
+      "completed": true,
+      "customerId": 1
+    },
+    {
+      "orderId": 2,
+      "date": "2024-11-02T14:15:00",
+      "completed": true,
+      "customerId": 2
+    },
+    {
+      "orderId": 3,
+      "date": "2024-11-03T09:45:00",
+      "completed": true,
+      "customerId": 3
+    },
+    {
+      "orderId": 4,
+      "date": "2024-11-04T16:20:00",
+      "completed": false,
+      "customerId": 4
+    },
+    {
+      "orderId": 5,
+      "date": "2024-11-05T11:00:00",
+      "completed": true,
+      "customerId": 5
+    }
+  ],
+  "orderItems": [
+    {
+      "orderItemId": 1,
+      "quantity": 2,
+      "unitPrice": 15.99,
+      "discount": 0.00,
+      "bookId": 1,
+      "orderId": 1
+    },
+    {
+      "orderItemId": 2,
+      "quantity": 1,
+      "unitPrice": 22.99,
+      "discount": 2.00,
+      "bookId": 3,
+      "orderId": 1
+    },
+    {
+      "orderItemId": 3,
+      "quantity": 3,
+      "unitPrice": 14.99,
+      "discount": 0.00,
+      "bookId": 7,
+      "orderId": 2
+    },
+    {
+      "orderItemId": 4,
+      "quantity": 1,
+      "unitPrice": 24.99,
+      "discount": 0.00,
+      "bookId": 6,
+      "orderId": 3
+    },
+    {
+      "orderItemId": 5,
+      "quantity": 2,
+      "unitPrice": 18.99,
+      "discount": 3.00,
+      "bookId": 5,
+      "orderId": 3
+    },
+    {
+      "orderItemId": 6,
+      "quantity": 1,
+      "unitPrice": 12.99,
+      "discount": 0.00,
+      "bookId": 2,
+      "orderId": 4
+    },
+    {
+      "orderItemId": 7,
+      "quantity": 2,
+      "unitPrice": 19.99,
+      "discount": 0.00,
+      "bookId": 9,
+      "orderId": 5
+    },
+    {
+      "orderItemId": 8,
+      "quantity": 1,
+      "unitPrice": 16.99,
+      "discount": 1.50,
+      "bookId": 10,
+      "orderId": 5
+    }
+  ],
+  "payments": [
+    {
+      "paymentId": 1,
+      "amount": 52.97,
+      "date": "2024-11-01T10:35:00",
+      "method": "Credit Card",
+      "orderId": 1
+    },
+    {
+      "paymentId": 2,
+      "amount": 44.97,
+      "date": "2024-11-02T14:20:00",
+      "method": "Cash",
+      "orderId": 2
+    },
+    {
+      "paymentId": 3,
+      "amount": 58.97,
+      "date": "2024-11-03T09:50:00",
+      "method": "Debit Card",
+      "orderId": 3
+    },
+    {
+      "paymentId": 4,
+      "amount": 55.47,
+      "date": "2024-11-05T11:10:00",
+      "method": "Credit Card",
+      "orderId": 5
+    }
+  ],
+  "employees": [
+    {
+      "employeeId": 1,
+      "name": "Michael Scott"
+    },
+    {
+      "employeeId": 2,
+      "name": "Pam Beesly"
+    },
+    {
+      "employeeId": 3,
+      "name": "Jim Halpert"
+    }
+  ],
+  "stores": [
+    {
+      "storeId": 1,
+      "name": "Downtown BookStore",
+      "currency": "USD"
+    },
+    {
+      "storeId": 2,
+      "name": "Westside BookStore",
+      "currency": "USD"
+    }
+  ]
+}
